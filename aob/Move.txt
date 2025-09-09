@@ -1,0 +1,3 @@
+pxgme.exe+2B80F4 - 48 89 81 A0070000     - mov [rcx+000007A0],rax
+pxgme.exe+2B80FB - 66 89 91 A8070000     - mov [rcx+000007A8],dx
+pxgme.exe+2B8102 - 48 89 81 AC070000     - mov [rcx+000007AC],rax
